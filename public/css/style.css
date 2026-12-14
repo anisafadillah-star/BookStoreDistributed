@@ -1,0 +1,944 @@
+
+/* =========================================
+   BOOKSTORE DISTRIBUTED
+   TEMA CREAM & PINK PASTEL
+========================================= */
+
+/* WARNA UTAMA */
+:root {
+    --cream: #fff9f5;
+    --cream-dark: #f8eee8;
+    --pink-light: #f8e6e9;
+    --pink-soft: #f2d9df;
+    --pink: #e8bdc8;
+    --pink-dark: #b87989;
+    --rose: #a96679;
+    --mauve: #78545d;
+    --text-dark: #493a3d;
+    --text-muted: #99858a;
+    --white: #fffefe;
+    --border: #f0dfe2;
+    --success-bg: #e7f0e5;
+    --success-text: #63815d;
+}
+
+/* =========================================
+   PENGATURAN DASAR
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    background-color: var(--white);
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+    color: var(--text-dark) !important;
+    font-size: 22px;
+    letter-spacing: .2px;
+}
+
+.navbar-brand span {
+    color: var(--pink-dark);
+}
+
+.nav-link {
+    color: var(--mauve) !important;
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 15px;
+    transition: .2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--pink-dark) !important;
+}
+
+.navbar-toggler {
+    border-color: var(--pink);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(184, 121, 137, .15);
+}
+
+/* =========================================
+   HERO BERANDA
+========================================= */
+
+.hero {
+    padding: 85px 0;
+    background: linear-gradient(
+        120deg,
+        var(--cream-dark),
+        var(--pink-light)
+    );
+}
+
+.hero-label,
+.section-label {
+    color: var(--pink-dark);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 18px 0;
+    color: var(--text-dark);
+}
+
+.hero h1 span {
+    color: var(--pink-dark);
+}
+
+.hero-description {
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 28px;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 430px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(120, 84, 93, .12);
+}
+
+/* =========================================
+   TOMBOL UTAMA
+========================================= */
+
+.btn-main {
+    display: inline-block;
+    background-color: var(--pink-dark);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.btn-main:hover {
+    background-color: var(--rose);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-outline-main {
+    display: inline-block;
+    border: 1px solid var(--pink-dark);
+    color: var(--rose);
+    padding: 11px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.btn-outline-main:hover {
+    background-color: var(--pink-dark);
+    color: white;
+}
+
+/* =========================================
+   BUKU PILIHAN BERANDA
+========================================= */
+
+.books-section {
+    padding: 75px 0;
+    background-color: var(--cream);
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: var(--text-dark);
+}
+
+.section-heading p {
+    color: var(--text-muted);
+}
+
+.book-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100%;
+    transition: .25s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(120, 84, 93, .10);
+}
+
+.book-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.book-info {
+    padding: 20px;
+}
+
+.book-info h5 {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text-dark);
+}
+
+.book-info p {
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.book-info span {
+    color: var(--rose);
+    font-weight: bold;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background-color: var(--pink-light);
+    padding: 35px 15px;
+    color: var(--text-dark);
+    text-align: center;
+}
+
+.footer h5 {
+    font-weight: bold;
+    color: var(--mauve);
+}
+
+.footer p {
+    margin-bottom: 8px;
+    color: var(--text-muted);
+}
+
+.footer small {
+    color: var(--text-muted);
+}
+
+/* =========================================
+   HEADER KATALOG
+========================================= */
+
+.catalog-header {
+    background: linear-gradient(
+        135deg,
+        var(--cream-dark),
+        var(--pink-light)
+    );
+    padding: 65px 0;
+    text-align: center;
+}
+
+.catalog-header h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin: 12px 0;
+}
+
+.catalog-header p:last-child {
+    color: var(--text-muted);
+}
+
+/* =========================================
+   AREA KATALOG
+========================================= */
+
+.catalog-section {
+    padding: 65px 0 85px;
+    background-color: var(--cream);
+}
+
+.catalog-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.catalog-top h4 {
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 5px;
+}
+
+.catalog-top p {
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* PENCARIAN */
+
+.search-box {
+    width: 100%;
+    max-width: 360px;
+}
+
+.search-box .form-control {
+    padding: 13px 16px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: var(--text-dark);
+}
+
+.search-box .form-control:focus {
+    border-color: var(--pink-dark);
+    box-shadow: 0 0 0 3px rgba(184, 121, 137, .13);
+}
+
+/* =========================================
+   KARTU BUKU KATALOG
+========================================= */
+
+.catalog-card {
+    height: 100%;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all .25s ease;
+}
+
+.catalog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(120, 84, 93, .12);
+}
+
+/* SAMPUL BUKU */
+
+.book-cover {
+    height: 235px;
+    margin: 15px;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: white;
+    box-shadow: inset 0 0 25px rgba(0, 0, 0, .06);
+}
+
+.cover-0 {
+    background: linear-gradient(145deg, #dbaeba, #a96d7f);
+}
+
+.cover-1 {
+    background: linear-gradient(145deg, #e8c4c9, #bd8997);
+}
+
+.cover-2 {
+    background: linear-gradient(145deg, #c9b9c8, #88748b);
+}
+
+.cover-3 {
+    background: linear-gradient(145deg, #d9b8a8, #a77c78);
+}
+
+.cover-decoration {
+    font-size: 10px;
+    letter-spacing: 3px;
+    opacity: .85;
+}
+
+.cover-icon {
+    font-size: 48px;
+}
+
+.book-cover h3 {
+    font-size: 19px;
+    font-weight: 700;
+    max-width: 220px;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.book-cover span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    opacity: .85;
+}
+
+/* INFORMASI BUKU */
+
+.catalog-info {
+    padding: 5px 20px 22px;
+}
+
+.book-author {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.catalog-info h5 {
+    color: var(--text-dark);
+    font-size: 17px;
+    font-weight: 700;
+    min-height: 42px;
+    margin-bottom: 18px;
+}
+
+/* HARGA DAN STOK */
+
+.book-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 8px;
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+}
+
+.price-label {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.catalog-price {
+    color: var(--rose);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.stock-badge {
+    background: var(--pink-light);
+    color: var(--mauve);
+    border-radius: 20px;
+    padding: 6px 10px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+/* =========================================
+   HALAMAN PEMESANAN
+========================================= */
+
+.order-header {
+    background: linear-gradient(
+        135deg,
+        var(--cream-dark),
+        var(--pink-light)
+    );
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.order-header p {
+    color: var(--pink-dark);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.order-header h1 {
+    color: var(--text-dark);
+    font-size: 38px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.order-header span {
+    color: var(--text-muted);
+}
+
+.order-section {
+    background: var(--cream);
+    padding: 65px 15px 75px;
+}
+
+.order-card {
+    background: var(--white);
+    max-width: 620px;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(120, 84, 93, .07);
+}
+
+.order-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.order-icon {
+    display: inline-flex;
+    background: var(--pink-light);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.order-title h3 {
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.order-title p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.order-card .form-label {
+    color: var(--mauve);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.order-card .form-control,
+.order-card .form-select {
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background-color: var(--white);
+    color: var(--text-dark);
+}
+
+.order-card .form-control:focus,
+.order-card .form-select:focus {
+    border-color: var(--pink-dark);
+    box-shadow: 0 0 0 3px rgba(184, 121, 137, .13);
+}
+
+/* TOTAL PEMBAYARAN */
+
+.order-total {
+    background: var(--pink-light);
+    border: 1px solid var(--pink-soft);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 28px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-total span {
+    color: var(--mauve);
+    font-size: 14px;
+}
+
+.order-total h3 {
+    color: var(--rose);
+    font-weight: 700;
+    margin: 7px 0 0;
+}
+
+.total-icon {
+    font-size: 30px !important;
+}
+
+/* TOMBOL PEMESANAN */
+
+.btn-order {
+    width: 100%;
+    border: none;
+    background: var(--pink-dark);
+    color: white;
+    padding: 15px;
+    border-radius: 9px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.btn-order:hover {
+    background: var(--rose);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   HALAMAN RIWAYAT PESANAN
+========================================= */
+
+.history-header {
+    background: linear-gradient(
+        135deg,
+        var(--cream-dark),
+        var(--pink-light)
+    );
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.history-header p {
+    color: var(--pink-dark);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.history-header h1 {
+    color: var(--text-dark);
+    font-size: 38px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.history-header span {
+    color: var(--text-muted);
+}
+
+.history-section {
+    background: var(--cream);
+    min-height: 450px;
+    padding: 60px 15px;
+}
+
+.history-card {
+    background: var(--white);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(120, 84, 93, .06);
+}
+
+.history-title {
+    margin-bottom: 25px;
+}
+
+.history-title h3 {
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.history-title p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.history-card .table {
+    margin-bottom: 0;
+}
+
+.history-card thead th {
+    background: var(--pink-light);
+    color: var(--mauve);
+    white-space: nowrap;
+    padding: 15px;
+    border-color: var(--border);
+}
+
+.history-card tbody td {
+    color: var(--mauve);
+    padding: 15px;
+    border-color: var(--border);
+}
+
+/* =========================================
+   HALAMAN PESANAN BERHASIL
+========================================= */
+
+.success-section {
+    background: var(--cream);
+    min-height: 600px;
+    padding: 70px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-card {
+    background: var(--white);
+    max-width: 560px;
+    width: 100%;
+    text-align: center;
+    padding: 45px 35px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(120, 84, 93, .07);
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    background: var(--success-bg);
+    color: var(--success-text);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0 auto 22px;
+}
+
+.success-label {
+    color: var(--pink-dark);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.success-card h1 {
+    color: var(--text-dark);
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.success-description {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 15px 0 25px;
+}
+
+/* DETAIL PESANAN */
+
+.success-detail {
+    background: var(--pink-light);
+    border: 1px solid var(--pink-soft);
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.success-detail p {
+    color: var(--mauve);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.success-detail h4 {
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.success-detail hr {
+    border-color: var(--pink);
+    opacity: .7;
+}
+
+.success-status {
+    color: var(--success-text);
+    font-weight: 700;
+}
+
+/* TOMBOL SUKSES */
+
+.success-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-success-main,
+.btn-success-secondary {
+    display: block;
+    padding: 13px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.btn-success-main {
+    background: var(--pink-dark);
+    color: white;
+}
+
+.btn-success-main:hover {
+    background: var(--rose);
+    color: white;
+}
+
+.btn-success-secondary {
+    border: 1px solid var(--pink);
+    color: var(--mauve);
+}
+
+.btn-success-secondary:hover {
+    background: var(--pink-light);
+    color: var(--rose);
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 9px 0;
+    }
+}
+
+/* =========================================
+   RESPONSIVE HP
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Beranda */
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        height: 230px;
+    }
+
+    /* Katalog */
+    .catalog-header h1 {
+        font-size: 32px;
+    }
+
+    .catalog-top {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box {
+        max-width: 100%;
+    }
+
+    .book-cover {
+        height: 220px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE HP KECIL
+========================================= */
+
+@media (max-width: 576px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .catalog-header h1,
+    .order-header h1,
+    .history-header h1 {
+        font-size: 29px;
+    }
+
+    .order-card {
+        padding: 25px 18px;
+    }
+
+    .history-card {
+        padding: 18px 12px;
+    }
+
+    .success-card {
+        padding: 30px 20px;
+    }
+
+    .success-card h1 {
+        font-size: 27px;
+    }
+
+    .success-section {
+        min-height: 500px;
+        padding: 45px 15px;
+    }
+}
+/* FOTO SAMPUL BUKU */
+.book-cover {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    background: var(--pink-light);
+    border-radius: 14px 14px 0 0;
+    position: relative;
+}
+
+.book-cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+    display: block;
+}
+
+.book-cover-fallback {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    color: var(--mauve);
+    background: var(--pink-light);
+}
+
+.book-cover-fallback span {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.book-cover-fallback h3 {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.book-cover-fallback small {
+    font-size: 10px;
+    letter-spacing: 2px;
+}

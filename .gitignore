@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Environment dan password
+.env
+.env.*
+!.env.example
+
+# Log
+npm-debug.log*

@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookStore Distributed</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Sendiri -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                BookStore <span>Distributed</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Beranda
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="katalog.html">
+                            Katalog Buku
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pemesanan.html">
+                            Pemesanan
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="riwayat.html">
+                            Riwayat Pesanan
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+                    <p class="hero-label">SELAMAT DATANG DI BOOKSTORE</p>
+
+                    <h1>
+                        Temukan Buku Favoritmu
+                        <span>di Sini.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Beragam pilihan buku menarik untuk menemani
+                        perjalanan belajar dan menambah wawasanmu.
+                    </p>
+
+                    <a href="katalog.html" class="btn btn-main">
+                        Lihat Koleksi Buku
+                    </a>
+                </div>
+
+                <div class="col-lg-5 text-center mt-4 mt-lg-0">
+                    <div class="hero-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=700"
+                            alt="Rak buku"
+                        >
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Buku Pilihan -->
+    <section class="books-section">
+        <div class="container">
+
+            <div class="section-heading text-center">
+                <p class="section-label">KOLEKSI KAMI</p>
+                <h2>Buku Pilihan</h2>
+                <p>Beberapa buku yang bisa kamu temukan di toko kami.</p>
+            </div>
+
+            <div class="row g-4 mt-3">
+
+                <div class="col-md-4">
+                    <div class="book-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500"
+                            alt="Buku pemrograman"
+                        >
+                        <div class="book-info">
+                            <h5>Belajar PHP Dasar</h5>
+                            <p>Pemrograman</p>
+                            <span>Rp85.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="book-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500"
+                            alt="Buku novel"
+                        >
+                        <div class="book-info">
+                            <h5>Laskar Pelangi</h5>
+                            <p>Novel</p>
+                            <span>Rp75.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="book-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=500"
+                            alt="Buku teknologi"
+                        >
+                        <div class="book-info">
+                            <h5>Kecerdasan Buatan</h5>
+                            <p>Teknologi</p>
+                            <span>Rp125.000</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="katalog.html" class="btn btn-outline-main">
+                    Lihat Semua Buku
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <h5>BookStore Distributed</h5>
+            <p>Temukan buku dan perluas wawasanmu.</p>
+            <small>&copy; 2026 BookStore Distributed. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
